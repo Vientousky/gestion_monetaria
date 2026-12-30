@@ -1,0 +1,38 @@
+# ENTORNOS VIRTUALES
+.venv/
+node_modules/
+
+dist/
+output/
+.vercel/
+.netlify/
+.vinxi/
+app.config.timestamp_*.js
+.pytest_cache/
+coverage/
+htmlcov/
+*.log
+.mypy_cache/
+.ruff_cache/
+build/
+*.egg-info/
+.ipynb_checkpoints/
+
+# VARIBLE DE ENTORNO 
+.env
+.env*
+!.env.example
+
+# IDES AND EDITORS
+.vscode/
+.idea/
+.project
+.classpath 
+*.launch
+.settings/
+
+#SISTEMA DE ARCHIVOS
+.DB_Store
+*.db
+__pycache__/
+*.py[cod]
